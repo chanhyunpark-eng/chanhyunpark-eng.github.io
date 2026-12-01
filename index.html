@@ -122,6 +122,9 @@ figcaption{font-family:var(--mono);font-size:.76rem;color:var(--muted);margin-to
 .terms th{text-align:left;font-family:var(--mono);font-size:.7rem;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:6px 0;border-bottom:1px solid var(--rule)}
 .terms td{padding:6px 0;border-bottom:1px solid var(--rule)}
 @media (max-width:460px){.gpa{grid-template-columns:1fr}}
+.job{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap}
+.jobrole{color:var(--data);font-weight:500;margin-top:4px}
+.jobdate{color:var(--muted)}
 .honors{margin:0;padding-left:1.1em;display:grid;gap:6px}
 .skills{display:flex;flex-wrap:wrap;gap:6px}
 .skills span{font-family:var(--mono);font-size:.8rem;border:1px solid var(--rule);padding:2px 8px}
@@ -180,12 +183,18 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);padd
 <section class="group" id="experience" aria-labelledby="h-exp">
   <h2 id="h-exp">Experience</h2>
   <article id="rov-internship" style="border-top:0;padding-top:0">
-    <h3>R&amp;D Intern, Underwater Solution Co., Ltd.<span class="status live">In progress</span></h3>
-    <dl class="titleblock mono">
-      <dt>Period</dt><dd>Sep – Dec 2026</dd>
-    </dl>
-    <p>Piloting a Blue Robotics ROV for underwater hull inspections of berthed commercial vessels; maintaining ROVs, 3D-printing components and writing post-inspection technical reports.</p>
-    <p><b>What I observed in the field.</b> The ROV display showed only depth, not the vehicle's <span style="white-space:nowrap">x–y</span> position on the hull, so an inspection depended heavily on the pilot's experience and was slow and costly. Turbid water made the camera view worse, and I saw tether entanglement incidents happen partly because we lost track of where the vehicle was. These problems showed me how much an inspection, and every judgment built on it, depends on knowing where the robot is.</p>
+    <div class="job">
+      <div>
+        <h3>Underwater Solution Co., Ltd.</h3>
+        <p class="jobrole">R&amp;D Intern · Busan, Korea</p>
+      </div>
+      <span class="mono jobdate">Sep 2026 – present</span>
+    </div>
+    <ul class="points">
+      <li>Piloted a Blue Robotics ROV for underwater hull inspections of berthed commercial vessels</li>
+      <li>Maintained the ROVs and fabricated components by 3D printing</li>
+      <li>Wrote the technical report after each inspection</li>
+    </ul>
   </article>
 </section>
 
