@@ -173,7 +173,7 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);padd
   <div class="sub">More</div>
   <div class="cards more3">
     <a class="card" href="#heave-rk4"><div class="body"><span class="tag">Individual · 2025</span><b>SPAR heave solver</b><span>RK4 solvers in Python for linearly and quadratically damped heave, verified against the analytical solution.</span></div></a>
-    <a class="card" href="#model-boat"><div class="body"><span class="tag">1st of 8 teams · 2025</span><b>Obstacle-avoiding model boat</b><span>Arduino boat that ranges obstacles with an ultrasonic sensor and stops before a collision.</span></div></a>
+    <a class="card" href="#model-boat"><div class="body"><span class="tag">1st of 8 teams · 2025</span><b>Obstacle-avoiding model boat</b><span>Raspberry Pi and Arduino boat that ranges walls and obstacles with ultrasonic sensors and maneuvers around them.</span></div></a>
     <a class="card" href="#vlcc-lines"><div class="body"><span class="tag">President's Award · 2022</span><b>319K DWT VLCC hull lines</b><span>Hull lines for a team design at the National Student Ship Design Contest.</span></div></a>
   </div>
 </section>
@@ -188,12 +188,13 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);padd
         <h3>Underwater Solution Co., Ltd.</h3>
         <p class="jobrole">R&amp;D Intern · Busan, Korea</p>
       </div>
-      <span class="mono jobdate">Sep 2026 – present</span>
+      <span class="mono jobdate">Sep 2026 – Dec 2026</span>
     </div>
     <ul class="points">
       <li>Piloted a Blue Robotics ROV for underwater hull inspections of berthed commercial vessels</li>
-      <li>Maintained the ROVs and fabricated components by 3D printing</li>
-      <li>Wrote the technical report after each inspection</li>
+      <li>Disassembled and reassembled ROVs for maintenance</li>
+      <li>Calculated and experimentally verified the buoyancy of the ROV's foam modules</li>
+      <li>Instructed KMOU students in ROV piloting during a course lab session</li>
     </ul>
   </article>
 </section>
@@ -201,9 +202,9 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);padd
 <section class="group" id="g-edu" aria-labelledby="h-edu">
   <h2 id="h-edu">Education &amp; Background</h2>
   <div class="rows">
-    <div class="row"><span class="mono">2021 – 2027</span><div><b>B.S. in Naval Architecture &amp; Ocean Systems Engineering</b> (expected Feb 2027), Korea Maritime &amp; Ocean University
+    <div class="row"><span class="mono">2021 – 2027</span><div><b>B.Eng. in Naval Architecture &amp; Ocean Systems Engineering</b> (expected Feb 2027), Korea Maritime &amp; Ocean University
       <div class="gpa">
-        <div class="stat"><span class="k">Upper-division GPA</span><b>4.33 <i>/ 4.5</i></b><span class="n">Spring 2025 – Spring 2026</span></div>
+        <div class="stat"><span class="k">Junior/senior-year GPA</span><b>4.32 <i>/ 4.5</i></b><span class="n">Spring 2025 – Spring 2026, regular semesters</span></div>
         <div class="stat"><span class="k">Cumulative GPA</span><b>3.78 <i>/ 4.5</i></b><span class="n">Rank 10 of 58</span></div>
       </div>
       <table class="terms">
@@ -220,10 +221,13 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);padd
       <li><b>President's Award, The Korean Society of Ocean Engineers</b> (Oct 2026): 2026 Ocean Engineering CAE Competition, top 5 teams nationwide</li>
       <li><b>President's Award, The Society of Naval Architects of Korea</b> (Nov 2022): 31st National Student Ship Design Contest, top 5 teams nationwide</li>
       <li><b>Merit Scholarship, KMOU</b>: Spring 2025, Fall 2025, Spring 2026</li>
+      <li><b>Service Scholarship, KMOU</b>: Spring 2026, Fall 2026</li>
+      <li><b>Best Squad Leader Award</b> and <b>Superior Warrior Award</b>, Korea Army Training Center (2024): awarded by the Commanding General</li>
+      <li><b>Recruit Training Commendation</b>, Korea Army Training Center (Sep 2024): awarded by the Battalion Commander</li>
     </ul></div></div>
-    <div class="row"><span class="mono">Leadership</span><div>Student council president, College of Ocean Science and Engineering (Mar 2026 – present)</div></div>
-    <div class="row"><span class="mono">Service</span><div>Republic of Korea Army, drill instructor at the Korea Army Training Center (Jun 2023 – Dec 2024); Best Squad Leader Award</div></div>
-    <div class="row"><span class="mono">Tools</span><div class="skills"><span>STAR-CCM+</span><span>QBlade</span><span>Rhino</span><span>HForm</span><span>AutoCAD</span><span>Python</span><span>Arduino</span></div></div>
+    <div class="row"><span class="mono">Leadership</span><div>Student council president, College of Ocean Science and Engineering (Mar 2026 – present); director of student welfare, same council (Mar 2025 – Feb 2026)</div></div>
+    <div class="row"><span class="mono">Service</span><div>Republic of Korea Army, assistant drill instructor (squad leader) at the Korea Army Training Center (Jun 2023 – Dec 2024)</div></div>
+    <div class="row"><span class="mono">Tools</span><div class="skills"><span>STAR-CCM+</span><span>QBlade</span><span>Rhino</span><span>HForm</span><span>AutoCAD</span><span>Python</span><span>Raspberry Pi</span><span>Arduino</span></div></div>
   </div>
 </section>
 
@@ -358,9 +362,9 @@ footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);padd
     <h3>Autonomous Model Boat with Ultrasonic Obstacle Avoidance<span class="status done">1st of 8 teams</span></h3>
     <dl class="titleblock mono">
       <dt>Context</dt><dd>ICT Convergence Design course, KMOU, 2025</dd>
-      <dt>Tools</dt><dd>Arduino, ultrasonic range sensor</dd>
+      <dt>Tools</dt><dd>Raspberry Pi, Arduino (Firmata), ultrasonic range sensors</dd>
     </dl>
-    <p>An Arduino-controlled model boat that measures the range to obstacles ahead with an ultrasonic sensor and stops and reverses before a collision. It ranked first of 8 teams in the department-wide course.</p>
+    <p>A model boat whose ultrasonic sensors on the front and both sides measure the distance to walls and obstacles; the program matches each situation to one of several predefined cases and executes its maneuver, such as stopping and reversing or turning and then going straight. A Raspberry Pi runs the program and drives the sensors and motors through an Arduino (Firmata). It ranked first of 8 teams in the department-wide course.</p>
   </article>
 
   <article id="vlcc-lines">
